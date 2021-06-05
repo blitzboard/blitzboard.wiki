@@ -1,3 +1,3 @@
-Welcome to the hellograph wiki!
+Templates
 
-- [Mind Map]
+- [[Mind Map]]
