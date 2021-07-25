@@ -1,3 +1,1 @@
-Templates
-
-- [[Mind Map]]
+none
